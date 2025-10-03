@@ -22,5 +22,7 @@ An easy-to-use, AI-assisted e-commerce app design that works on both desktop and
 - Seasonal campaign banners (e.g., Diwali, Durga Puja offers)  
 - Seller analytics powered by AI  
 
+## Video Link : https://www.linkedin.com/feed/update/urn:li:activity:7379812730435731456/
+
 👨‍💻 Designed & documented by **Aniket Saha**  
 **LinkedIn:** https://www.linkedin.com/in/aniket-saha-7620301b3/
